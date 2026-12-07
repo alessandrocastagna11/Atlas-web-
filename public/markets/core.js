@@ -23,10 +23,19 @@ const h=history(r.history,session);return {id,symbol,name:str(r.name),kind,curre
 }
 function auction(r){const s=r.isin,d=date(r.auction_date),m=date(r.maturity),settle=date(r.settlement);if(!isin(s)||!["BTP","BOT"].includes(r.kind)||!d||!m||!settle||d>settle||settle>=m)fail("Risultato asta non valido");let p=r.auction_price_source_value==null?null:money(r.auction_price_source_value),y=decimal(r.auction_yield_source_value);if((p!==null&&p>200)||(p===null&&y===null))fail("Prezzo o rendimento asta non valido");return {isin:s,kind:r.kind,description:str(r.description),auction_date:d,settlement:settle,maturity:m,tranche:str(String(r.tranche??""),30),category:str(r.category,20),auction_price:p,auction_yield_pct:y,yield_convention:str(r.yield_convention,60),basis:"AUCTION_RESULT_NOT_SECONDARY_QUOTE"}}
 function bundle(x){if(x?.schema!==1||x.kind!=="ATLAS_MARKETS_PRIVATE"||x.mode!=="PRIVATE_SESSION_ONLY")fail("Formato o perimetro non riconosciuto");const seen=new Set();const instruments=rows(x.instruments??[]).map(record);for(const r of instruments){if(seen.has(r.id))fail("Identità duplicata");seen.add(r.id)}const auctions=rows(x.auctions??[]).map(auction);return {schema:1,kind:x.kind,mode:x.mode,instruments,auctions}}
+function bondCombined(x){
+ const c=x.catalog,f=x.feed,s=x.screener;
+ if(!c||!f||!str(x.catalog_sha256,64)||!str(x.feed_sha256,64)||!/^([0-9a-f]{64})$/.test(x.catalog_sha256)||!/^([0-9a-f]{64})$/.test(x.feed_sha256)||f.catalog_sha256!==x.catalog_sha256||!date(f.expected_session)||!date(c.source?.publication_date)||c.source.publication_date>f.expected_session)fail("Snapshot obbligazionari non allineati");
+ const refs=new Map();for(const r of rows(c.rows)){if(!isin(r.isin)||refs.has(r.isin)||!["BTP","BOT"].includes(r.kind)||!date(r.maturity))fail("Catalogo obbligazionario non valido");refs.set(r.isin,r)}
+ const quotes=new Map();for(const r of rows(f.records)){const t=refs.get(r.isin);if(!t||quotes.has(r.isin)||t.kind!==r.kind||r.session!==f.expected_session||r.currency!=="EUR"||r.venue!=="MOTX"||r.basis!=="DELAYED_LAST_TRADE_UNQUALIFIED"||r.state!=="REFERENCE_ONLY"||!stamp(r.trade_at)||!stamp(r.publication_at)||Date.parse(r.trade_at)>Date.parse(r.publication_at)||money(r.price)===null)fail("Quotazione obbligazionaria non allineata");quotes.set(r.isin,r)}
+ const yields=new Map();if(s!=null){if(s.state!=="INDICATIVE_SHADOW_ONLY"||s.catalog_sha256!==x.catalog_sha256||s.feed_sha256!==x.feed_sha256||s.screener?.state!=="SCENARIO_ONLY")fail("Rendimenti non allineati");for(const r of rows(s.screener.rows)){const q=quotes.get(r.isin),t=refs.get(r.isin);if(!q||!t||yields.has(r.isin)||r.kind!==t.kind||r.maturity!==t.maturity||r.quote_session!==f.expected_session||r.trade_at!==q.trade_at||r.price_basis!==q.basis)fail("Rendimento non allineato al prezzo");yields.set(r.isin,r)}}
+ return [...refs.values()].map(r=>{const q=quotes.get(r.isin),y=yields.get(r.isin);return {id:"bond:"+r.isin,symbol:r.isin,name:r.description,kind:r.kind,currency:"EUR",source:q?"Euronext Milan — delayed last trade":"Banca d’Italia — catalogo",basis:q?q.basis:"CATALOG_ONLY",session:q?q.session:c.source.publication_date,observed_at:q?.trade_at??null,price:q?.price??null,maturity:r.maturity,coupon_pct:r.coupon_annual_pct,gross_yield_pct:y?.gross_xirr_pct??null,net_yield_pct:y?.net_xirr_pct??null,yield_basis:y?"SCENARIO_XIRR_SIMPLIFIED_TAX_NOT_CERTIFIED":null,quality:q?"REFERENCE_ONLY — NOT EXECUTABLE":r.status,history:[]}})
+}
 function adapt(x){
  if(x?.kind==="ATLAS_MARKETS_PRIVATE")return bundle(x);
  let instruments=[],auctions=[];
- if(Array.isArray(x)&&x.every(r=>typeof r.symbol==="string"&&Object.hasOwn(r,"daily_status")&&Object.hasOwn(r,"last_confirmed_daily_bar"))){
+ if(x?.kind==="ATLAS_DATAHUB_BOND_PRIVATE"){instruments=bondCombined(x);auctions=x.auctions??[];}
+ else if(Array.isArray(x)&&x.every(r=>typeof r.symbol==="string"&&Object.hasOwn(r,"daily_status")&&Object.hasOwn(r,"last_confirmed_daily_bar"))){
  instruments=x.map(r=>{const b=r.last_confirmed_daily_bar;return {id:"listing:"+r.symbol,symbol:r.symbol,kind:"UNCLASSIFIED",currency:r.currency,source:r.source_host,basis:"CONFIRMED_DAILY_CLOSE",session:b?.session??null,observed_at:r.observed_at_utc,price:b?.price??null,quality:r.daily_status,history:[]}}).filter(r=>r.currency&&r.source&&r.observed_at);
  }else if(Array.isArray(x?.coins)&&typeof x.provider==="string"){
  instruments=x.coins.map(r=>({id:r.asset_id,symbol:r.symbol,name:r.name,kind:"CRYPTO",currency:"EUR",source:x.provider,basis:"PROVIDER_SPOT_SNAPSHOT",observed_at:r.time,price:r.price,change_24h_pct:r.change,quality:x.state,history:[]}));
@@ -41,6 +50,13 @@ function adapt(x){
 }
 function selectHistory(h,days){if(!h.length)return [];const end=Date.parse(h[h.length-1].session);return days===null?h:h.filter(r=>Date.parse(r.session)>=end-days*DAY)}
 function performance(h){if(h.length<2)return null;return (h[h.length-1].close/h[0].close-1)*100}
-function merge(base,privateRows){const map=new Map(base.map(r=>[r.id,{...r}]));for(const r of privateRows){const old=map.get(r.id);if(old&&old.currency&&old.currency!==r.currency)continue;map.set(r.id,{...old,...r,kind:r.kind==="UNCLASSIFIED"&&old?old.kind:r.kind,name:r.name??old?.name??null})}return [...map.values()]}
+function merge(base,privateRows){const map=new Map(base.map(r=>[r.id,{...r}]));for(const r of privateRows){const old=map.get(r.id);if(old&&old.currency&&old.currency!==r.currency)continue;
+ // Latest complete record replaces prior financial fields. Never combine a
+ // price from one source/session with yield or bars from another implicitly.
+ if(old?.source&&old?.session&&r.session&&r.session<old.session)continue;
+ const next={...old,...r,kind:r.kind==="UNCLASSIFIED"&&old?old.kind:r.kind,name:r.name??old?.name??null};
+ if(old?.source&&old?.basis&&old?.history_basis&&old.source===r.source&&old.basis===r.basis&&old.history_basis===r.history_basis&&old.currency===r.currency){
+ const h=new Map((old.history??[]).map(x=>[x.session,x.close]));let conflict=false;for(const x of r.history??[]){if(h.has(x.session)&&h.get(x.session)!==x.close){conflict=true;break}h.set(x.session,x.close)}if(!conflict)next.history=[...h].map(([session,close])=>({session,close})).sort((a,b)=>a.session.localeCompare(b.session));}
+ map.set(r.id,next)}return [...map.values()]}
 g.AtlasMarkets=Object.freeze({catalog,bundle,adapt,isin,history,selectHistory,performance,merge});
 })(typeof globalThis!=="undefined"?globalThis:this);
