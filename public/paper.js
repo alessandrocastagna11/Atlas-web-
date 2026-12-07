@@ -13,8 +13,9 @@ function dataHubPage(){
  if(loading)return;loading=true;btn.disabled=true;root.replaceChildren();status.textContent='Lettura del registro ufficiale…';
  try{
  async function getJSON(path,ms){const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),ms);try{const r=await fetch(path,{cache:'no-store',signal:ctl.signal,credentials:'omit'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(d.schema!==1||d.mode!=='PUBLIC_AUDIT_ONLY'||!Array.isArray(d.symbols)||!['UPSTREAM_READ','VERIFIED_SNAPSHOT'].includes(d.delivery))throw Error('schema');return d;}finally{clearTimeout(timer)}}
- let d;try{d=await getJSON('/api/datahub',15000)}catch(e){d=await getJSON('/data/datahub-snapshot.json',8000);if(d.delivery!=='VERIFIED_SNAPSHOT')throw Error('snapshot schema');}
+ let d;try{d=await getJSON('/api/datahub',22000)}catch(e){d=await getJSON('/data/datahub-snapshot.json',8000);if(d.delivery!=='VERIFIED_SNAPSHOT')throw Error('snapshot schema');}
  if(!root.isConnected)return;
+ if(d.delivery==='UPSTREAM_READ'&&d.upstream_channel){const source=el('p','Canale di acquisizione: '+d.upstream_channel,'sub');root.append(source);}
  if(d.delivery==='VERIFIED_SNAPSHOT'){const banner=el('div',undefined,'notice');banner.textContent='Collegamento diretto non disponibile. Visualizzata una copia verificata dell’audit del '+date(d.finished_at_utc)+' (ora italiana), NON aggiornata in diretta.'+(d.upstream_error?' Diagnostica: '+d.upstream_error+'.':'');root.append(banner);}
  if(!root.isConnected)return;
  const elapsed=(Date.now()-Date.parse(d.finished_at_utc))/3600000;
