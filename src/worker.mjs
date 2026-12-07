@@ -20,18 +20,27 @@ function normalize(a,q) {
 }
 const BASE="https://raw.githubusercontent.com/alessandrocastagna11/atlas-top10-forward/atlas-datahub-shadow-live/";
 async function load(path) {
- const r=await fetch(BASE+path,{headers:{Accept:"application/json"},redirect:"error",signal:AbortSignal.timeout(10000),cf:{cacheEverything:true,cacheTtl:120}});
- if(!r.ok)throw Error("UPSTREAM_UNAVAILABLE");
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),8000);
+ try {
+ const r=await fetch(BASE+path,{headers:{Accept:"application/json"},redirect:"error",signal:controller.signal});
+ if(!r.ok)throw Error("UPSTREAM_HTTP_"+r.status);
  const t=await r.text();if(t.length>8000000)throw Error("UPSTREAM_TOO_LARGE");
  return JSON.parse(t);
+ }finally{clearTimeout(timer);}
 }
 function response(data,status=200){return new Response(JSON.stringify(data),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff","X-Robots-Tag":"noindex, nofollow, noarchive","Referrer-Policy":"no-referrer"}})}
+function diagnostic(e){const s=String(e?.message||"");return /^(UPSTREAM_HTTP_[0-9]{3}|UPSTREAM_TOO_LARGE|INVALID_PUBLIC_AUDIT|INVALID_SYMBOL_REPORT|INVALID_QUARANTINE)$/.test(s)?s:e?.name==="AbortError"?"UPSTREAM_TIMEOUT":"UPSTREAM_FETCH_OR_PARSE_FAILED"}
 export default {async fetch(request,env){
  const url=new URL(request.url);
  if(!url.pathname.startsWith("/api/"))return env.ASSETS.fetch(request);
  if(url.pathname!=="/api/datahub")return response({error:"NOT_FOUND"},404);
  if(request.method!=="GET")return response({error:"METHOD_NOT_ALLOWED"},405);
  if(url.search)return response({error:"QUERY_NOT_SUPPORTED"},400);
- try{const [a,q]=await Promise.all([load("datahub_shadow/latest.json"),load("datahub_shadow/pairs/quarantine.json").catch(()=>null)]);return response(normalize(a,q));}
- catch{return response({error:"AUDIT_UNAVAILABLE"},503);}
+ try{const [a,q]=await Promise.all([load("datahub_shadow/latest.json"),load("datahub_shadow/pairs/quarantine.json").catch(()=>null)]);return response({...normalize(a,q),delivery:"UPSTREAM_READ",delivery_warning:q?null:"Registro quarantena non disponibile"});}
+ catch(e){
+ const reason=diagnostic(e);
+ try{const snap=await env.ASSETS.fetch(new Request(new URL("/data/datahub-snapshot.json",url.origin)));if(!snap.ok)throw Error("SNAPSHOT_HTTP");const d=await snap.json();if(d.schema!==1||d.mode!=="PUBLIC_AUDIT_ONLY"||d.delivery!=="VERIFIED_SNAPSHOT")throw Error("SNAPSHOT_SCHEMA");return response({...d,upstream_error:reason});}
+ catch{return response({error:"AUDIT_UNAVAILABLE",reason},503);}
+ }
 }};

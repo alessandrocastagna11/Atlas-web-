@@ -1,0 +1,2011 @@
+{
+  "schema": 1,
+  "mode": "PUBLIC_AUDIT_ONLY",
+  "session": "2026-12-04",
+  "finished_at_utc": "2026-12-07T11:18:56.770641+00:00",
+  "state": "EXECUTION_BLOCKED",
+  "reference_series": 385,
+  "native_received": 373,
+  "native_requested": 373,
+  "fx_received": 14,
+  "fx_expected": 14,
+  "comparison_counts": {
+    "MATCH": 385
+  },
+  "comparison_count": 385,
+  "financial_parity": "NOT_TESTED",
+  "fx_calendar_certified": false,
+  "formal_window_started": false,
+  "same_vendor": true,
+  "quarantine_aligned": true,
+  "quarantine_count": 8,
+  "quarantine_checked_at": "2026-12-07T11:12:09.810473+00:00",
+  "full_data_parity": false,
+  "symbols": [
+    {
+      "symbol": "000660.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "005380.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "005930.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "005935.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "009150.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "0388.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "0700.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "0857.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "0939.HK",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "105560.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1120.SR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1180.SR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1211.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1211.SR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1288.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1299.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1303.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1398.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "1810.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2222.SR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2303.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2308.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2317.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2318.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2330.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2383.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2388.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2454.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2628.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "285A.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2881.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2882.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2891.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "2914.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "3037.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "3690.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "3711.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "3968.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "3988.HK",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "402340.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "4063.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "4502.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "4519.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "4578.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "5803.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6098.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6367.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6501.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6503.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6701.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6702.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6752.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6758.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6857.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6861.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6981.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "7011.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "7182.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "7203.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "7267.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "7741.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "7974.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8001.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8002.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8031.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8035.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8053.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8058.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8306.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8316.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8411.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8591.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8630.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8725.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8750.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8766.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "9432.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "9433.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "9434.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "9618.HK",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "9983.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "9984.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "9988.HK",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "9999.HK",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "AAL.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AAPL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ABBN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ABBV",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ABNB",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ABT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ABX.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ACN",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AD.AS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ADI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ADP",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AEM.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AI.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AIR.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ALC.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ALV.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AMAT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AMD",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AMGN",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AMZN",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ANET",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ANZ.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "APH",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "APP",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ASM.AS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ASML.AS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ATD.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AVGO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AXP",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "AZN.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BA.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BAC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BARC.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BAS.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BATS.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BAYN.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BBVA.MC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BHP.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BKNG",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BLK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BMO.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BMY",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BN.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BN.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BNP.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BNS.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BP.L",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "BRK-B",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "BX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "C",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CABK.MC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CAT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CB",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CBA.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CFR.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CM.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CME",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CNQ.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CNR.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "COF",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "COP",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "COST",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CP.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CPG.L",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "ADJUSTED_HISTORY_REVIEW_REQUIRED",
+          "DIVIDEND_RECONCILIATION_REQUIRED",
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "CRM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CRWD",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CS.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CSCO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CSL.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CSU.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CVE.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CVNA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CVS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CVX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "D05.SI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DB1.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DBK.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DELL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DG.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DGE.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DHL.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DHR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DIS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DNB.OL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DOL.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DSV.CO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DTE.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EL.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ENB.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ENEL.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ENGI.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ENI.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ENR.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EOAN.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EQNR.OL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ETN",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURAUD=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURCAD=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURCHF=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURDKK=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURGBP=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURHKD=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURINR=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURJPY=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURKRW=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURNOK=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURSAR=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURSGD=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURTWD=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EURUSD=X",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "EXPN.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "FER.MC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "FFH.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "FNV.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "FTNT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "G.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GALD.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GEV",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GILD",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GIVN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GLE.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GLEN.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GMAB.CO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GMG.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GOOG",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GOOGL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GSK.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HD",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HEIA.AS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HLN.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HO.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HOLN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HSBA.L",
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
+    },
+    {
+      "symbol": "IBE.MC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "IBKR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "IBM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "IFC.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "IFX.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "III.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "INFY.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "INGA.AS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "INTC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ISP.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ISRG",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ITX.MC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "JNJ",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "JPM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "KLAC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "KO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "L.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LIN",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LLOY.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LLY",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LMT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LONN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LOW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LR.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LRCX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LSEG.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "LT.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MC.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MCD",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MCK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MDT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "META",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MFC.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MPC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MQG.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MRK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MRK.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MRVL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MSFT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MU",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MUV2.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NA.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NAB.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NDA-FI.HE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NEE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NEM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NESN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NET",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NFLX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NG.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NOKIA.HE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NOVN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NOVO-B.CO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NTR.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NVDA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "NWG.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "O39.SI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "OR.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ORA.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ORCL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PANW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PEP",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PFE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PG",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PGR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PH",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PLD",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PLTR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "POW.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PRX.AS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "QCOM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RACE.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "REL.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "REP.MC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RHM.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RIO.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RKT.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RMS.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ROP.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RR.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RTX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RWE.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "RY.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SAF.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SAN.MC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SAN.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SAP.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SBIN.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SBUX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SCHW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SDZ.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SGO.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SHEL.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SHOP.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SIE.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SIKA.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SLF.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SNDK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SPGI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SPY",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SREN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SSE.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "STAN.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "STX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SU.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SU.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SYK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TCS.NS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TD.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TJX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TMO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TMUS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TRP.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TSCO.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TSLA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TTE.PA",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "TXN",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "U11.SI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "UBER",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "UBSG.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "UCG.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ULVR.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "UNH",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "UNP",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "V",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "VRTX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "VZ",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WBC.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WDC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WDS.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WELL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WES.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WFC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WMT",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WOW.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WPM.TO",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLB",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLF",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLP",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLRE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLU",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLV",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XLY",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "XOM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "Z74.SI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ZURN.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    }
+  ],
+  "sources": [
+    "https://github.com/alessandrocastagna11/atlas-top10-forward/blob/atlas-datahub-shadow-live/datahub_shadow/latest.json",
+    "https://github.com/alessandrocastagna11/atlas-top10-forward/blob/atlas-datahub-shadow-live/datahub_shadow/pairs/quarantine.json"
+  ],
+  "delivery": "VERIFIED_SNAPSHOT",
+  "snapshot_provenance": {
+    "audit_blob": "9b69ca75430b63203b5eadee57dbaf8519a18a36",
+    "quarantine_blob": "b6291f608c3dcede4c48e02aacd4d3110318d424"
+  },
+  "delivery_warning": "Copia verificata su GitHub; non è una lettura live."
+}
