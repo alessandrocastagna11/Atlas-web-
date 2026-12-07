@@ -1,0 +1,16 @@
+import test from "node:test";import assert from "node:assert/strict";import "../public/markets/core.js";import {readFileSync} from "node:fs";const A=globalThis.AtlasMarkets;
+const base={id:"listing:TEST",symbol:"TEST",kind:"EQUITY",currency:"EUR",source:"synthetic test",basis:"CONFIRMED_DAILY_CLOSE",session:"2026-12-04",price:10,history:[{session:"2026-12-01",close:8},{session:"2026-12-04",close:10}],history_basis:"UNADJUSTED_CLOSE"};
+const B=r=>({schema:1,kind:"ATLAS_MARKETS_PRIVATE",mode:"PRIVATE_SESSION_ONLY",instruments:[r],auctions:[]});
+test("catalog identities unique",()=>{const c=A.catalog(JSON.parse(readFileSync(new URL("../public/markets/catalog.json",import.meta.url))));assert.equal(c.instruments.length,new Set(c.instruments.map(r=>r.id)).size);assert.ok(c.instruments.some(r=>r.symbol==="AAPL"&&r.name));assert.ok(!c.instruments.some(r=>"price" in r||"market_cap" in r));});
+test("history and performance",()=>{let x=A.bundle(B(base)).instruments[0];assert.equal(A.performance(x.history),25);assert.equal(A.selectHistory(x.history,1).length,1);assert.equal(A.performance([]),null);});
+test("no fabricated series",()=>{assert.equal(A.bundle(B({...base,history:[]})).instruments[0].history.length,0);});
+test("invalid price",()=>assert.throws(()=>A.bundle(B({...base,price:-1}))));
+test("duplicate dates",()=>assert.throws(()=>A.bundle(B({...base,history:[base.history[0],base.history[0]]}))));
+test("invalid date",()=>assert.throws(()=>A.history([{session:"2026-02-31",close:10}])));
+test("future to session rejected",()=>assert.throws(()=>A.bundle(B({...base,history:[{session:"2026-12-05",close:10}]}))));
+test("auction cannot become secondary",()=>assert.throws(()=>A.bundle(B({...base,basis:"AUCTION_RESULT_NOT_SECONDARY_QUOTE"}))));
+test("quote currency conflict not merged",()=>assert.equal(A.merge([{id:"listing:TEST",currency:"USD",name:"Test"}],[base])[0].currency,"USD"));
+test("crypto identity preserved",()=>{let x=A.adapt({provider:"Test",state:"SHADOW_FRESH",coins:[{asset_id:"crypto:bitcoin",symbol:"BTC",name:"Bitcoin",time:"2026-12-07T10:00:00Z",price:100,change:1}]}).instruments[0];assert.equal(x.id,"crypto:bitcoin");assert.equal(x.price,100);});
+test("monitor close not indicative tick",()=>{let x=A.adapt([{symbol:"TEST",currency:"USD",source_host:"test",observed_at_utc:"2026-12-07T10:00:00Z",daily_status:"STALE",last_confirmed_daily_bar:{session:"2026-12-04",price:10},quote_price:999}]).instruments[0];assert.equal(x.price,10);assert.equal(x.session,"2026-12-04");});
+test("auction retained separate",()=>{let x=A.adapt({rows:[{isin:"IT0005416570",kind:"BTP",auction_date:"2026-11-01",settlement:"2026-11-03",maturity:"2031-01-01",auction_price_source_value:"99.1",auction_yield_source_value:"3.5",basis:"AUCTION_RESULT_NOT_SECONDARY_QUOTE"}]});assert.equal(x.instruments.length,0);assert.equal(x.auctions[0].auction_price,99.1);});
+test("bond scenario no invented price",()=>{let x=A.adapt({state:"INDICATIVE_SHADOW_ONLY",screener:{rows:[{isin:"IT0005416570",kind:"BTP",maturity:"2031-01-01",price_source:"test",price_basis:"DELAYED_LAST_TRADE_UNQUALIFIED",quote_session:"2026-12-04",gross_xirr_pct:3,net_xirr_pct:2.6}]}}).instruments[0];assert.equal(x.price,null);assert.equal(x.net_yield_pct,2.6);});
