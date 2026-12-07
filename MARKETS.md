@@ -10,3 +10,5 @@ Test: node --test tests/markets.test.mjs. No change to operational repository, m
 
 ## Joined private bond feed
 For a single comparable price/yield table, build a local envelope {kind:"ATLAS_DATAHUB_BOND_PRIVATE",catalog_sha256,feed_sha256,catalog,feed,screener,auctions}. catalog is OFFICIAL_CIRCULATION payload; feed is EURONEXT_MOT_DIAGNOSTIC payload; screener is optional BOND_CONNECTED_SHADOW payload. Join only matching snapshot identifiers, session, ISIN, trade timestamp and basis. The supplied hashes are linkage identifiers, not a local cryptographic verification of the full provider payload. Yield stays null if the screener is absent; auction prices remain separate. Use scripts/markets-private-export.mjs to combine authorized local exports. It creates a new local file and never uploads. Do not commit any private exports.
+
+December 2026 planned calendar added from reviewed Treasury calendar (page 15, Imprebanca mirror); dates are schedule facts, not confirmation of issuance. Static, not automated. Official announcement/result links remain authoritative for changes.

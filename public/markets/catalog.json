@@ -9527,5 +9527,34 @@
       "monitor": false,
       "audit": false
     }
-  ]
+  ],
+  "issuance_calendar": {
+    "scope": "2026-12",
+    "reviewed_on": "2026-12-07",
+    "state": "PLANNED_NOT_NOTICE_CONFIRMED",
+    "source": "Calendario emissioni 2026 del Dipartimento del Tesoro, p.15, copia Imprebanca",
+    "url": "https://www.imprebanca.it/documents/20117/47593/Calendario-Emissioni-Titoli-di-Stato-2026.pdf/16ecc16f-2ed5-d669-40d8-f80cbd88592c",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "event": "Comunicazioni BOT e medio-lungo termine"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Asta BOT"
+      },
+      {
+        "date": "2026-12-11",
+        "event": "Asta titoli a medio-lungo termine"
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Regolamento BOT"
+      },
+      {
+        "date": "2026-12-15",
+        "event": "Regolamento medio-lungo termine"
+      }
+    ]
+  }
 }
