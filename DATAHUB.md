@@ -1,0 +1,3 @@
+# Atlas Web 0.6 — osservatorio DataHub
+
+API GET /api/datahub: legge esclusivamente due registri pubblici di audit SHADOW, non i dataset dei fornitori. Allowlist dei campi, nessuna quotazione o NAV. Quarantena utilizzata solo se sessione e hash di riferimento coincidono. Cache upstream 120 secondi; nessun dato sostitutivo in caso di errore. Nessuna richiesta al repository operativo in scrittura. I dati sono audit, non segnali o ordini. La pagina e l'API restano noindex; accesso pubblico. Dati personali fittizi fino al collaudo completo. Prezzi e serie storiche: non pubblicati, licenze da verificare.
