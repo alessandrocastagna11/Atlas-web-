@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
-  "session": "2026-12-04",
-  "finished_at_utc": "2026-12-07T11:18:56.770641+00:00",
+  "session": "2026-12-07",
+  "finished_at_utc": "2026-12-08T09:26:13.628538+00:00",
   "state": "EXECUTION_BLOCKED",
-  "reference_series": 385,
-  "native_received": 373,
-  "native_requested": 373,
+  "reference_series": 415,
+  "native_received": 401,
+  "native_requested": 403,
   "fx_received": 14,
   "fx_expected": 14,
   "comparison_counts": {
-    "MATCH": 385
+    "MATCH": 415
   },
-  "comparison_count": 385,
+  "comparison_count": 415,
   "financial_parity": "NOT_TESTED",
   "fx_calendar_certified": false,
   "formal_window_started": false,
   "same_vendor": true,
   "quarantine_aligned": true,
-  "quarantine_count": 8,
-  "quarantine_checked_at": "2026-12-07T11:12:09.810473+00:00",
+  "quarantine_count": 6,
+  "quarantine_checked_at": "2026-12-08T11:01:21.470946+00:00",
   "full_data_parity": false,
   "symbols": [
     {
@@ -53,6 +53,16 @@
       "quarantine": null
     },
     {
+      "symbol": "0669.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "068270.KS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "0700.HK",
       "comparison": "MATCH",
       "quarantine": null
@@ -65,13 +75,7 @@
     {
       "symbol": "0939.HK",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "DIVIDEND_QUARANTINE",
-        "reasons": [
-          "DIVIDEND_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "105560.KS",
@@ -154,6 +158,11 @@
       "quarantine": null
     },
     {
+      "symbol": "2382.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "2383.TW",
       "comparison": "MATCH",
       "quarantine": null
@@ -221,13 +230,7 @@
     {
       "symbol": "3988.HK",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "DIVIDEND_QUARANTINE",
-        "reasons": [
-          "DIVIDEND_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "402340.KS",
@@ -245,12 +248,32 @@
       "quarantine": null
     },
     {
+      "symbol": "4503.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "4519.T",
       "comparison": "MATCH",
       "quarantine": null
     },
     {
+      "symbol": "4568.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "4578.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "4661.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "5108.T",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -261,6 +284,16 @@
     },
     {
       "symbol": "6098.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6178.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6301.T",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -351,6 +384,11 @@
     },
     {
       "symbol": "8002.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "8015.T",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -817,11 +855,9 @@
       "symbol": "CPG.L",
       "comparison": "MATCH",
       "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "status": "DIVIDEND_QUARANTINE",
         "reasons": [
-          "ADJUSTED_HISTORY_REVIEW_REQUIRED",
-          "DIVIDEND_RECONCILIATION_REQUIRED",
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+          "DIVIDEND_RECONCILIATION_REQUIRED"
         ],
         "buy_allowed": false
       }
@@ -857,6 +893,11 @@
       "quarantine": null
     },
     {
+      "symbol": "CSX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "CVE.TO",
       "comparison": "MATCH",
       "quarantine": null
@@ -878,6 +919,11 @@
     },
     {
       "symbol": "D05.SI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "DANSKE.CO",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1082,6 +1128,11 @@
       "quarantine": null
     },
     {
+      "symbol": "FRE.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "FTNT",
       "comparison": "MATCH",
       "quarantine": null
@@ -1093,6 +1144,11 @@
     },
     {
       "symbol": "GALD.SW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "GD",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1127,6 +1183,11 @@
       "quarantine": null
     },
     {
+      "symbol": "GLW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "GMAB.CO",
       "comparison": "MATCH",
       "quarantine": null
@@ -1153,6 +1214,11 @@
     },
     {
       "symbol": "GSK.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "HCA",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1213,6 +1279,11 @@
       "quarantine": null
     },
     {
+      "symbol": "ICE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "ICICIBANK.NS",
       "comparison": "MATCH",
       "quarantine": null
@@ -1229,6 +1300,11 @@
     },
     {
       "symbol": "III.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "IMB.L",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1274,6 +1350,11 @@
     },
     {
       "symbol": "KLAC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "KNEBV.HE",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1353,6 +1434,11 @@
       "quarantine": null
     },
     {
+      "symbol": "MBG.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "MC.PA",
       "comparison": "MATCH",
       "quarantine": null
@@ -1383,6 +1469,11 @@
       "quarantine": null
     },
     {
+      "symbol": "MMM",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "MO",
       "comparison": "MATCH",
       "quarantine": null
@@ -1404,6 +1495,11 @@
     },
     {
       "symbol": "MRK.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "MRNA",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1583,12 +1679,32 @@
       "quarantine": null
     },
     {
+      "symbol": "PRY.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PSX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "PWR",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "QCOM",
       "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "RACE.MI",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "REGN",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1724,6 +1840,11 @@
     },
     {
       "symbol": "SNDK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "SNOW",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1868,7 +1989,17 @@
       "quarantine": null
     },
     {
+      "symbol": "UPS",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "V",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "VLO",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1909,6 +2040,11 @@
     },
     {
       "symbol": "WFC",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "WM",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -2004,8 +2140,8 @@
   ],
   "delivery": "VERIFIED_SNAPSHOT",
   "snapshot_provenance": {
-    "audit_blob": "9b69ca75430b63203b5eadee57dbaf8519a18a36",
-    "quarantine_blob": "b6291f608c3dcede4c48e02aacd4d3110318d424"
+    "audit_blob": null,
+    "quarantine_blob": null
   },
-  "delivery_warning": "Copia verificata su GitHub; non è una lettura live."
+  "delivery_warning": "Copia del registro pubblico acquisita automaticamente; non è una lettura live."
 }
