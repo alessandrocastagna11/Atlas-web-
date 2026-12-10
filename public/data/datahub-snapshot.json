@@ -2,7 +2,7 @@
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
   "session": "2026-12-08",
-  "finished_at_utc": "2026-12-09T09:48:26.898352+00:00",
+  "finished_at_utc": "2026-12-09T20:59:29.225094+00:00",
   "state": "EXECUTION_BLOCKED",
   "reference_series": 422,
   "native_received": 410,
@@ -18,8 +18,8 @@
   "formal_window_started": false,
   "same_vendor": true,
   "quarantine_aligned": true,
-  "quarantine_count": 2,
-  "quarantine_checked_at": "2026-12-09T11:41:38.246880+00:00",
+  "quarantine_count": 36,
+  "quarantine_checked_at": "2026-12-09T21:34:38.572898+00:00",
   "full_data_parity": false,
   "symbols": [
     {
@@ -491,12 +491,24 @@
     {
       "symbol": "9988.HK",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "9999.HK",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "AAL.L",
@@ -506,7 +518,13 @@
     {
       "symbol": "AAPL",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "ABBN.SW",
@@ -586,7 +604,13 @@
     {
       "symbol": "AMD",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "AMGN",
@@ -596,7 +620,13 @@
     {
       "symbol": "AMZN",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "ANET",
@@ -616,7 +646,13 @@
     {
       "symbol": "APP",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "ASM.AS",
@@ -636,7 +672,13 @@
     {
       "symbol": "AVGO",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "AXISBANK.NS",
@@ -666,7 +708,13 @@
     {
       "symbol": "BAC",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "BAJFINANCE.NS",
@@ -751,7 +799,13 @@
     {
       "symbol": "BP.L",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "BRK-B",
@@ -845,6 +899,7 @@
         "status": "PRICE_OR_HISTORY_QUARANTINE",
         "reasons": [
           "ADJUSTED_HISTORY_REVIEW_REQUIRED",
+          "DIVIDEND_RECONCILIATION_REQUIRED",
           "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
         ],
         "buy_allowed": false
@@ -858,7 +913,13 @@
     {
       "symbol": "CRWD",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "CS.PA",
@@ -868,7 +929,13 @@
     {
       "symbol": "CSCO",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "CSL.AX",
@@ -938,7 +1005,13 @@
     {
       "symbol": "DELL",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "DG.PA",
@@ -1198,12 +1271,24 @@
     {
       "symbol": "GOOG",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "GOOGL",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "GS",
@@ -1273,7 +1358,13 @@
     {
       "symbol": "IBM",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "ICE",
@@ -1318,7 +1409,13 @@
     {
       "symbol": "INTC",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "ISP.MI",
@@ -1458,7 +1555,13 @@
     {
       "symbol": "META",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "MFC.TO",
@@ -1508,7 +1611,13 @@
     {
       "symbol": "MRVL",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "MS",
@@ -1518,7 +1627,13 @@
     {
       "symbol": "MSFT",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "MSI",
@@ -1528,7 +1643,13 @@
     {
       "symbol": "MU",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "MUV2.DE",
@@ -1568,12 +1689,24 @@
     {
       "symbol": "NET",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "NFLX",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "NG.L",
@@ -1603,7 +1736,13 @@
     {
       "symbol": "NVDA",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "NWG.L",
@@ -1628,12 +1767,24 @@
     {
       "symbol": "ORCL",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "PANW",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "PEP",
@@ -1668,7 +1819,13 @@
     {
       "symbol": "PLTR",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "PM",
@@ -1848,12 +2005,24 @@
     {
       "symbol": "SNDK",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "SNOW",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "SO",
@@ -1868,7 +2037,13 @@
     {
       "symbol": "SPY",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "SREN.SW",
@@ -1908,7 +2083,13 @@
     {
       "symbol": "T",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "TCS.NS",
@@ -1948,7 +2129,13 @@
     {
       "symbol": "TSLA",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "TTE.PA",
@@ -1968,7 +2155,13 @@
     {
       "symbol": "UBER",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "UBSG.SW",
@@ -2033,7 +2226,13 @@
     {
       "symbol": "WDC",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "WDS.AX",
@@ -2093,7 +2292,13 @@
     {
       "symbol": "XLF",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "XLI",
