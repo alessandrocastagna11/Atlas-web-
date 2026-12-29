@@ -1,29 +1,34 @@
 {
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
-  "session": "2026-12-24",
-  "finished_at_utc": "2026-12-28T18:45:33.153771+00:00",
+  "session": "2026-12-28",
+  "finished_at_utc": "2026-12-29T09:12:16.609762+00:00",
   "state": "EXECUTION_BLOCKED",
-  "reference_series": 436,
-  "native_received": 422,
-  "native_requested": 422,
+  "reference_series": 440,
+  "native_received": 426,
+  "native_requested": 428,
   "fx_received": 14,
   "fx_expected": 14,
   "comparison_counts": {
-    "MATCH": 436
+    "MATCH": 440
   },
-  "comparison_count": 436,
+  "comparison_count": 440,
   "financial_parity": "NOT_TESTED",
   "fx_calendar_certified": false,
   "formal_window_started": false,
   "same_vendor": true,
   "quarantine_aligned": true,
-  "quarantine_count": 0,
-  "quarantine_checked_at": "2026-12-28T18:45:41.689343+00:00",
-  "full_data_parity": true,
+  "quarantine_count": 2,
+  "quarantine_checked_at": "2026-12-29T09:12:46.148465+00:00",
+  "full_data_parity": false,
   "symbols": [
     {
       "symbol": "0001.HK",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "000270.KS",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -288,6 +293,11 @@
       "quarantine": null
     },
     {
+      "symbol": "4901.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "5108.T",
       "comparison": "MATCH",
       "quarantine": null
@@ -359,6 +369,11 @@
     },
     {
       "symbol": "6861.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "6902.T",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -483,6 +498,11 @@
       "quarantine": null
     },
     {
+      "symbol": "8802.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "9432.T",
       "comparison": "MATCH",
       "quarantine": null
@@ -500,7 +520,13 @@
     {
       "symbol": "9618.HK",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "9983.T",
@@ -875,7 +901,15 @@
     {
       "symbol": "CPG.L",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "PRICE_OR_HISTORY_QUARANTINE",
+        "reasons": [
+          "ADJUSTED_HISTORY_REVIEW_REQUIRED",
+          "DIVIDEND_RECONCILIATION_REQUIRED",
+          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "CRM",
