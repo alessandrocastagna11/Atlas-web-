@@ -2,10 +2,10 @@
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
   "session": "2026-12-28",
-  "finished_at_utc": "2026-12-29T09:12:16.609762+00:00",
+  "finished_at_utc": "2026-12-29T15:01:02.069207+00:00",
   "state": "EXECUTION_BLOCKED",
   "reference_series": 440,
-  "native_received": 426,
+  "native_received": 428,
   "native_requested": 428,
   "fx_received": 14,
   "fx_expected": 14,
@@ -18,8 +18,8 @@
   "formal_window_started": false,
   "same_vendor": true,
   "quarantine_aligned": true,
-  "quarantine_count": 2,
-  "quarantine_checked_at": "2026-12-29T09:12:46.148465+00:00",
+  "quarantine_count": 4,
+  "quarantine_checked_at": "2026-12-29T15:22:34.561692+00:00",
   "full_data_parity": false,
   "symbols": [
     {
@@ -541,12 +541,24 @@
     {
       "symbol": "9988.HK",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "9999.HK",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "AAL.L",
