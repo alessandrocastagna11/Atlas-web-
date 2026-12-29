@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
-  "session": "2026-12-10",
-  "finished_at_utc": "2026-12-11T12:05:13.140503+00:00",
+  "session": "2026-12-24",
+  "finished_at_utc": "2026-12-28T18:45:33.153771+00:00",
   "state": "EXECUTION_BLOCKED",
-  "reference_series": 429,
-  "native_received": 417,
-  "native_requested": 417,
+  "reference_series": 436,
+  "native_received": 422,
+  "native_requested": 422,
   "fx_received": 14,
   "fx_expected": 14,
   "comparison_counts": {
-    "MATCH": 429
+    "MATCH": 436
   },
-  "comparison_count": 429,
+  "comparison_count": 436,
   "financial_parity": "NOT_TESTED",
   "fx_calendar_certified": false,
   "formal_window_started": false,
   "same_vendor": true,
   "quarantine_aligned": true,
   "quarantine_count": 0,
-  "quarantine_checked_at": "2026-12-11T12:22:45.067536+00:00",
+  "quarantine_checked_at": "2026-12-28T18:45:41.689343+00:00",
   "full_data_parity": true,
   "symbols": [
     {
@@ -183,6 +183,11 @@
       "quarantine": null
     },
     {
+      "symbol": "2412.TW",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "2454.TW",
       "comparison": "MATCH",
       "quarantine": null
@@ -333,6 +338,11 @@
       "quarantine": null
     },
     {
+      "symbol": "6723.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "6752.T",
       "comparison": "MATCH",
       "quarantine": null
@@ -359,6 +369,11 @@
     },
     {
       "symbol": "6981.T",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "7010.SR",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -733,6 +748,11 @@
       "quarantine": null
     },
     {
+      "symbol": "BMW.DE",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
       "symbol": "BMY",
       "comparison": "MATCH",
       "quarantine": null
@@ -794,6 +814,11 @@
     },
     {
       "symbol": "CBA.AX",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "CEG",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1029,6 +1054,11 @@
     },
     {
       "symbol": "EQNR.OL",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "ETERNAL.NS",
       "comparison": "MATCH",
       "quarantine": null
     },
@@ -1999,6 +2029,11 @@
     },
     {
       "symbol": "ULVR.L",
+      "comparison": "MATCH",
+      "quarantine": null
+    },
+    {
+      "symbol": "UMG.AS",
       "comparison": "MATCH",
       "quarantine": null
     },
