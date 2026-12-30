@@ -2,7 +2,7 @@
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
   "session": "2026-12-29",
-  "finished_at_utc": "2026-12-30T12:52:07.719932+00:00",
+  "finished_at_utc": "2026-12-30T14:20:27.783534+00:00",
   "state": "EXECUTION_BLOCKED",
   "reference_series": 440,
   "native_received": 428,
@@ -18,9 +18,9 @@
   "formal_window_started": false,
   "same_vendor": true,
   "quarantine_aligned": true,
-  "quarantine_count": 0,
-  "quarantine_checked_at": "2026-12-30T12:52:28.870598+00:00",
-  "full_data_parity": true,
+  "quarantine_count": 3,
+  "quarantine_checked_at": "2026-12-30T14:39:59.575383+00:00",
+  "full_data_parity": false,
   "symbols": [
     {
       "symbol": "0001.HK",
@@ -520,7 +520,13 @@
     {
       "symbol": "9618.HK",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "9983.T",
@@ -895,7 +901,13 @@
     {
       "symbol": "CPG.L",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "CRM",
@@ -2085,7 +2097,13 @@
     {
       "symbol": "VOD.L",
       "comparison": "MATCH",
-      "quarantine": null
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "VRTX",
