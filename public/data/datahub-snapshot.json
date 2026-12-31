@@ -2,16 +2,15 @@
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
   "session": "2026-12-30",
-  "finished_at_utc": "2026-12-31T03:54:18.716022+00:00",
+  "finished_at_utc": "2026-12-31T14:32:56.800897+00:00",
   "state": "EXECUTION_BLOCKED",
   "reference_series": 440,
-  "native_received": 315,
+  "native_received": 428,
   "native_requested": 428,
   "fx_received": 14,
   "fx_expected": 14,
   "comparison_counts": {
-    "MATCH": 329,
-    "WAITING_FOR_PROVIDER_PUBLICATION": 111
+    "MATCH": 440
   },
   "comparison_count": 440,
   "financial_parity": "NOT_TESTED",
@@ -19,8 +18,8 @@
   "formal_window_started": false,
   "same_vendor": true,
   "quarantine_aligned": true,
-  "quarantine_count": 33,
-  "quarantine_checked_at": "2026-12-31T06:47:20.563566+00:00",
+  "quarantine_count": 5,
+  "quarantine_checked_at": "2026-12-31T14:51:15.551511+00:00",
   "full_data_parity": false,
   "symbols": [
     {
@@ -100,12 +99,12 @@
     },
     {
       "symbol": "1120.SR",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "1180.SR",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -115,7 +114,7 @@
     },
     {
       "symbol": "1211.SR",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -145,7 +144,7 @@
     },
     {
       "symbol": "2222.SR",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -390,7 +389,7 @@
     },
     {
       "symbol": "7010.SR",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -563,7 +562,7 @@
     },
     {
       "symbol": "AAL.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -594,13 +593,7 @@
     {
       "symbol": "ABX.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "ACN",
@@ -609,7 +602,7 @@
     },
     {
       "symbol": "AD.AS",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -625,32 +618,26 @@
     {
       "symbol": "AEM.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "AI.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "AIR.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ALC.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ALV.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -695,24 +682,18 @@
     },
     {
       "symbol": "ASM.AS",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ASML.AS",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ATD.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "AVGO",
@@ -731,7 +712,7 @@
     },
     {
       "symbol": "AZN.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -741,7 +722,7 @@
     },
     {
       "symbol": "BA.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -756,27 +737,27 @@
     },
     {
       "symbol": "BARC.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "BAS.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "BATS.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "BAYN.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "BBVA.MC",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -802,17 +783,11 @@
     {
       "symbol": "BMO.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "BMW.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -822,39 +797,27 @@
     },
     {
       "symbol": "BN.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "BN.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "BNP.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "BNS.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "BP.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -874,7 +837,7 @@
     },
     {
       "symbol": "CABK.MC",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -899,19 +862,13 @@
     },
     {
       "symbol": "CFR.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "CM.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "CMCSA",
@@ -926,24 +883,12 @@
     {
       "symbol": "CNQ.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "CNR.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "COF",
@@ -963,18 +908,18 @@
     {
       "symbol": "CP.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "CPG.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
-      "quarantine": null
+      "comparison": "MATCH",
+      "quarantine": {
+        "status": "DIVIDEND_QUARANTINE",
+        "reasons": [
+          "DIVIDEND_RECONCILIATION_REQUIRED"
+        ],
+        "buy_allowed": false
+      }
     },
     {
       "symbol": "CRM",
@@ -988,7 +933,7 @@
     },
     {
       "symbol": "CS.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1004,13 +949,7 @@
     {
       "symbol": "CSU.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "CSX",
@@ -1025,13 +964,7 @@
     {
       "symbol": "CVE.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "CVNA",
@@ -1055,17 +988,17 @@
     },
     {
       "symbol": "DANSKE.CO",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "DB1.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "DBK.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1080,17 +1013,17 @@
     },
     {
       "symbol": "DG.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "DGE.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "DHL.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1105,28 +1038,22 @@
     },
     {
       "symbol": "DNB.OL",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "DOL.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "DSV.CO",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "DTE.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1136,48 +1063,42 @@
     },
     {
       "symbol": "EL.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ENB.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "ENEL.MI",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ENGI.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ENI.MI",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ENR.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "EOAN.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "EQNR.OL",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1262,39 +1183,27 @@
     },
     {
       "symbol": "EXPN.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "FER.MC",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "FFH.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "FNV.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "FRE.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1304,7 +1213,7 @@
     },
     {
       "symbol": "G.MI",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1334,17 +1243,17 @@
     },
     {
       "symbol": "GIVN.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "GLE.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "GLEN.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1354,7 +1263,7 @@
     },
     {
       "symbol": "GMAB.CO",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1379,7 +1288,7 @@
     },
     {
       "symbol": "GSK.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1399,17 +1308,17 @@
     },
     {
       "symbol": "HEIA.AS",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "HLN.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "HO.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1419,7 +1328,7 @@
     },
     {
       "symbol": "HSBA.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1429,7 +1338,7 @@
     },
     {
       "symbol": "IBE.MC",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1455,27 +1364,21 @@
     {
       "symbol": "IFC.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "IFX.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "III.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "IMB.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1485,7 +1388,7 @@
     },
     {
       "symbol": "INGA.AS",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1495,7 +1398,7 @@
     },
     {
       "symbol": "ISP.MI",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1505,7 +1408,7 @@
     },
     {
       "symbol": "ITX.MC",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1525,7 +1428,7 @@
     },
     {
       "symbol": "KNEBV.HE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1541,13 +1444,7 @@
     {
       "symbol": "L.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "LIN",
@@ -1556,7 +1453,7 @@
     },
     {
       "symbol": "LLOY.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1581,7 +1478,7 @@
     },
     {
       "symbol": "LR.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1591,7 +1488,7 @@
     },
     {
       "symbol": "LSEG.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1616,12 +1513,12 @@
     },
     {
       "symbol": "MBG.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "MC.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1647,13 +1544,7 @@
     {
       "symbol": "MFC.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "MMM",
@@ -1687,7 +1578,7 @@
     },
     {
       "symbol": "MRK.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1722,19 +1613,13 @@
     },
     {
       "symbol": "MUV2.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "NA.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "NAB.AX",
@@ -1743,7 +1628,7 @@
     },
     {
       "symbol": "NDA-FI.HE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1758,7 +1643,7 @@
     },
     {
       "symbol": "NESN.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1773,12 +1658,12 @@
     },
     {
       "symbol": "NG.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "NOKIA.HE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1788,19 +1673,13 @@
     },
     {
       "symbol": "NOVO-B.CO",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "NTR.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "NVDA",
@@ -1809,7 +1688,7 @@
     },
     {
       "symbol": "NWG.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1819,12 +1698,12 @@
     },
     {
       "symbol": "OR.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ORA.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1880,22 +1759,16 @@
     {
       "symbol": "POW.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "PRX.AS",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "PRY.MI",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1915,7 +1788,7 @@
     },
     {
       "symbol": "RACE.MI",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1925,7 +1798,7 @@
     },
     {
       "symbol": "REL.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1935,27 +1808,27 @@
     },
     {
       "symbol": "REP.MC",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "RHM.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "RIO.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "RKT.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "RMS.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1965,7 +1838,7 @@
     },
     {
       "symbol": "RR.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -1975,38 +1848,32 @@
     },
     {
       "symbol": "RWE.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "RY.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "SAF.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SAN.MC",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SAN.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SAP.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -2026,7 +1893,7 @@
     },
     {
       "symbol": "SCMN.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -2036,49 +1903,37 @@
     },
     {
       "symbol": "SGO.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SHEL.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SHOP.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "SIE.DE",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SIKA.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SLF.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "SLHN.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -2108,17 +1963,17 @@
     },
     {
       "symbol": "SREN.SW",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SSE.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "STAN.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -2128,19 +1983,13 @@
     },
     {
       "symbol": "SU.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "SU.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "SYK",
@@ -2160,13 +2009,7 @@
     {
       "symbol": "TD.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "TJX",
@@ -2186,17 +2029,11 @@
     {
       "symbol": "TRP.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "TSCO.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -2206,7 +2043,7 @@
     },
     {
       "symbol": "TTE.PA",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -2231,17 +2068,17 @@
     },
     {
       "symbol": "UCG.MI",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "ULVR.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
       "symbol": "UMG.AS",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": null
     },
     {
@@ -2271,7 +2108,7 @@
     },
     {
       "symbol": "VOD.L",
-      "comparison": "WAITING_FOR_PROVIDER_PUBLICATION",
+      "comparison": "MATCH",
       "quarantine": {
         "status": "DIVIDEND_QUARANTINE",
         "reasons": [
@@ -2343,13 +2180,7 @@
     {
       "symbol": "WPM.TO",
       "comparison": "MATCH",
-      "quarantine": {
-        "status": "PRICE_OR_HISTORY_QUARANTINE",
-        "reasons": [
-          "RAW_OR_VOLUME_RECONCILIATION_REQUIRED"
-        ],
-        "buy_allowed": false
-      }
+      "quarantine": null
     },
     {
       "symbol": "XLB",
