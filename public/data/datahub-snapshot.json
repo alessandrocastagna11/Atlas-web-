@@ -2,7 +2,7 @@
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
   "session": "2026-12-31",
-  "finished_at_utc": "2027-01-01T14:58:30.125770+00:00",
+  "finished_at_utc": "2027-01-01T19:18:02.555675+00:00",
   "state": "EXECUTION_BLOCKED",
   "reference_series": 440,
   "native_received": 424,
