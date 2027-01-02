@@ -2,7 +2,7 @@
   "schema": 1,
   "mode": "PUBLIC_AUDIT_ONLY",
   "session": "2026-12-31",
-  "finished_at_utc": "2027-01-01T19:18:02.555675+00:00",
+  "finished_at_utc": "2027-01-02T03:25:17.275380+00:00",
   "state": "EXECUTION_BLOCKED",
   "reference_series": 440,
   "native_received": 424,
@@ -20,7 +20,7 @@
   "same_vendor": true,
   "quarantine_aligned": true,
   "quarantine_count": 2,
-  "quarantine_checked_at": "2027-01-01T15:17:38.228917+00:00",
+  "quarantine_checked_at": "2027-01-02T03:25:35.237061+00:00",
   "full_data_parity": false,
   "symbols": [
     {
